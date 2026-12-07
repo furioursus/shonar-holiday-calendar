@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-11-30T22:41:39+00:00",
+ "scraped_at": "2026-12-07T22:58:37+00:00",
  "events": [
   {
    "title": "ADHD Awareness Month",
@@ -122338,6 +122338,5892 @@
     "Lifestyle"
    ],
    "kind": "day"
+  },
+  {
+   "title": "Adopt A Senior Pet Month",
+   "slug": "adopt-a-senior-pet-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Awareness",
+    "Pet"
+   ],
+   "kind": "month",
+   "summary": "Adopt A Senior Pet Month, observed every November, highlights the plight of older animals in shelters. Discover why senior pets make wonderful companions and how to support their adoption."
+  },
+  {
+   "title": "Adopt a Turkey Month",
+   "slug": "adopt-a-turkey-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Pet",
+    "Wildlife"
+   ],
+   "kind": "month",
+   "summary": "Adopt a Turkey Month takes place every November, offering a compassionate way to save turkeys from the dinner table. Learn how to support sanctuaries and advocate for animal welfare."
+  },
+  {
+   "title": "All Saints Day",
+   "slug": "all-saints-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Christian",
+    "International"
+   ],
+   "kind": "day",
+   "summary": "All Saints Day, observed on November 1, honors all Christian saints, both known and unknown. It's a day for reverence, remembrance, and giving thanks for spiritual guidance."
+  },
+  {
+   "title": "All Saints Day (Spain)",
+   "slug": "all-saints-day-spain",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Appreciation",
+    "Catholic",
+    "Christian"
+   ],
+   "kind": "day",
+   "summary": "All Saints Day, or Todos Los Santos, is observed on November 1 in Spain. This Christian solemnity honors all known and unknown saints, with families visiting cemeteries and sharing traditional foods."
+  },
+  {
+   "title": "Anniversary of the Revolution",
+   "slug": "anniversary-of-the-revolution",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Historical"
+   ],
+   "kind": "day",
+   "summary": "The Anniversary of the Revolution in Algeria on November 1 commemorates the start of its war of independence from France. Discover its history and significance."
+  },
+  {
+   "title": "Antigua Independence Day",
+   "slug": "antigua-independence-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Cultural Holidays",
+    "Historical"
+   ],
+   "kind": "day",
+   "summary": "Antigua Independence Day, celebrated on November 1, marks the nation's freedom from Britain in 1981. Discover how this Caribbean gem honors its heritage with vibrant festivities."
+  },
+  {
+   "title": "Aviation History Month",
+   "slug": "aviation-history-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Historical",
+    "Technology"
+   ],
+   "kind": "month",
+   "summary": "Aviation History Month in November celebrates America's pivotal role in flight. Explore milestones, honor pioneers, and discover the impact of aviation on our world. Learn more!"
+  },
+  {
+   "title": "Banana Pudding Lovers Month",
+   "slug": "banana-pudding-lovers-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Dessert",
+    "Food",
+    "Sweet Food"
+   ],
+   "kind": "month",
+   "summary": "Banana Pudding Lovers Month celebrates the beloved dessert throughout November. Discover its rich history, find delicious recipes, and explore ways to enjoy this classic treat all month long. Join the festivities!"
+  },
+  {
+   "title": "Bladder Health Month",
+   "slug": "bladder-health-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "American",
+    "Awareness",
+    "Health"
+   ],
+   "kind": "month",
+   "summary": "Bladder Health Month is observed every November to raise awareness about bladder conditions, promote prevention, and encourage open discussion. Discover resources, support networks, and ways to advocate for better bladder health."
+  },
+  {
+   "title": "Calan Gaeaf",
+   "slug": "calan-gaeaf",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Cultural Holidays",
+    "Festivities",
+    "Fun"
+   ],
+   "kind": "day",
+   "summary": "Calan Gaeaf, celebrated on November 1, marks the Welsh welcome to winter and the spooky season. Discover its ancient Celtic roots and modern traditions."
+  },
+  {
+   "title": "COPD Awareness Month",
+   "slug": "copd-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "month",
+   "summary": "COPD Awareness Month in November focuses on Chronic Obstructive Pulmonary Disease, affecting over 30 million Americans. Explore risk factors, symptoms, and ways to support lung health initiatives. Get involved."
+  },
+  {
+   "title": "Coronation Day of His Majesty the King",
+   "slug": "coronation-day-of-his-majesty-the-king",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Civic"
+   ],
+   "kind": "day",
+   "summary": "Coronation Day of His Majesty the King, observed every November 1, commemorates the coronation of Bhutan's fifth 'Dragon King,' Jigme Khesar Namgyel Wangchuck. Discover Bhutan's unique celebration of its beloved monarch."
+  },
+  {
+   "title": "D. Hamilton Jackson Day",
+   "slug": "d-hamilton-jackson-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "American",
+    "Appreciation",
+    "Cultural Holidays"
+   ],
+   "kind": "day",
+   "summary": "D. Hamilton Jackson Day, observed on November 1, honors the legacy of a free press advocate in the U.S. Virgin Islands. Discover his fight for freedom of speech."
+  },
+  {
+   "title": "Deck the Everything Day",
+   "slug": "deck-the-everything-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Fun"
+   ],
+   "kind": "day",
+   "summary": "Deck the Everything Day on November 1 encourages early holiday decorating, letting you embrace festive joy ahead of December. Discover tips and deals to transform your home."
+  },
+  {
+   "title": "Diabetic Eye Disease Month",
+   "slug": "diabetic-eye-disease-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "month",
+   "summary": "Diabetic Eye Disease Month in November raises awareness about vision loss from diabetes. Learn about diabetic retinopathy, preventative care, and how to protect your eyesight."
+  },
+  {
+   "title": "Epilepsy Awareness Month",
+   "slug": "epilepsy-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "month",
+   "summary": "Epilepsy Awareness Month, observed throughout November, educates the public on epilepsy's causes, symptoms, and treatments. Learn how to support research and reduce stigma."
+  },
+  {
+   "title": "Erectile Dysfunction Awareness Month",
+   "slug": "erectile-dysfunction-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "month",
+   "summary": "Erectile Dysfunction Awareness Month takes place every November, encouraging open conversations about ED, its causes, treatments, and impact on men's health. Learn more."
+  },
+  {
+   "title": "Extra Mile Day",
+   "slug": "extra-mile-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Lifestyle",
+    "Work"
+   ],
+   "kind": "day",
+   "summary": "Extra Mile Day on November 1 celebrates individuals and organizations who consistently exceed expectations. Discover how going the extra mile impacts communities and inspires personal growth. Learn to make a difference."
+  },
+  {
+   "title": "Family Stories Month",
+   "slug": "family-stories-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Family",
+    "Historical"
+   ],
+   "kind": "month",
+   "summary": "Family Stories Month celebrates personal heritage every November. Discover ways to preserve your family's unique history through interviews, photos, and heirlooms."
+  },
+  {
+   "title": "Filipino Values Month",
+   "slug": "filipino-values-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Appreciation",
+    "Awareness",
+    "Cultural Holidays"
+   ],
+   "kind": "month",
+   "summary": "Filipino Values Month, observed every November, highlights the rich cultural principles and traditions that define the Filipino identity. Explore its history and how to participate."
+  },
+  {
+   "title": "Gluten-Free Diet Awareness Month",
+   "slug": "gluten-free-diet-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases",
+    "Food"
+   ],
+   "kind": "month",
+   "summary": "Gluten-Free Diet Awareness Month in November highlights celiac disease, gluten sensitivity, and the benefits of a gluten-free lifestyle. Discover resources, support, and delicious alternatives."
+  },
+  {
+   "title": "Haryana Day",
+   "slug": "haryana-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Conservation",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day",
+   "summary": "Haryana Day, celebrated on November 1, marks the formation of the Indian state of Haryana in 1966. Discover its rich cultural heritage and agricultural prowess."
+  },
+  {
+   "title": "International Pet Groomer Appreciation Day",
+   "slug": "international-pet-groomer-appreciation-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Careers",
+    "Pet",
+    "Pet Health"
+   ],
+   "kind": "day",
+   "summary": "International Pet Groomer Appreciation Day on November 1 honors the skilled professionals who keep our pets healthy and looking their best. Discover ways to thank your groomer."
+  },
+  {
+   "title": "Kannada Rajyothsava",
+   "slug": "kannada-rajyothsava",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Appreciation",
+    "Cultural Holidays",
+    "Historical",
+    "Indian Holidays"
+   ],
+   "kind": "day",
+   "summary": "Kannada Rajyothsava, or Karnataka Formation Day, celebrates the unification of Kannada-speaking regions into Karnataka state on November 1. Explore the rich culture and traditions of this Indian holiday."
+  },
+  {
+   "title": "Karnataka Rajyotsava Day",
+   "slug": "karnataka-rajyotsava-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Indian Holidays"
+   ],
+   "kind": "day",
+   "summary": "Karnataka Rajyotsava Day, celebrated every November 1, commemorates the state's formation in 1956. Discover vibrant cultural festivities, traditional music, and dance, marking a day of unity and pride for Kannadigas."
+  },
+  {
+   "title": "Kut",
+   "slug": "kut",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Cultural",
+    "Indian Holidays"
+   ],
+   "kind": "day",
+   "summary": "Kut, also known as Chavang Kut or Paddy Kut, is an ancient Indian harvest festival celebrated by the Kuki-Chin-Mizo people every November 1. Discover its rich history and cultural significance."
+  },
+  {
+   "title": "Library and Information Services Month",
+   "slug": "library-and-information-services-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Books",
+    "Educational"
+   ],
+   "kind": "month",
+   "summary": "Library and Information Services Month, celebrated throughout November, highlights the crucial role of libraries and information professionals. Discover how to support these vital community hubs and their impact on knowledge access."
+  },
+  {
+   "title": "Long-term Care Awareness Month",
+   "slug": "long-term-care-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Educational",
+    "Elderly"
+   ],
+   "kind": "month",
+   "summary": "Long-term Care Awareness Month in November highlights the critical need for quality long-term care for seniors and those with chronic conditions. Learn how to plan and advocate for compassionate support."
+  },
+  {
+   "title": "Lung Cancer Awareness Month",
+   "slug": "lung-cancer-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "month",
+   "summary": "Lung Cancer Awareness Month is observed every November to highlight the need for research and cultivate understanding of the disease. Learn how to get involved."
+  },
+  {
+   "title": "Manatee Awareness Month",
+   "slug": "manatee-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Awareness",
+    "Conservation",
+    "Wildlife"
+   ],
+   "kind": "month",
+   "summary": "Manatee Awareness Month in November highlights the urgent need for conservation efforts to protect these vulnerable marine mammals. Learn about threats and how to help."
+  },
+  {
+   "title": "Military Family Month",
+   "slug": "military-family-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "American",
+    "Family",
+    "Military"
+   ],
+   "kind": "month",
+   "summary": "Military Family Month, observed every November, honors the profound sacrifices and unwavering support of military families. Discover ways to show appreciation for their dedication."
+  },
+  {
+   "title": "National Adoption Month",
+   "slug": "national-adoption-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Children",
+    "Family",
+    "Parents"
+   ],
+   "kind": "month",
+   "summary": "National Adoption Month in November raises awareness for children awaiting families and celebrates all forms of adoption. Learn how to support or get involved."
+  },
+  {
+   "title": "National Alzheimer's Disease Awareness Month",
+   "slug": "national-alzheimers-disease-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Elderly"
+   ],
+   "kind": "month",
+   "summary": "National Alzheimer's Disease Awareness Month, observed each November, highlights the fight against this cruel disease affecting over 6 million Americans. Learn about symptoms, support, and research to help those impacted."
+  },
+  {
+   "title": "National Author's Day",
+   "slug": "national-authors-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Books",
+    "Career"
+   ],
+   "kind": "day",
+   "summary": "National Author's Day, observed every November 1, celebrates the brilliant minds behind our favorite books. Discover ways to honor writers and their literary contributions."
+  },
+  {
+   "title": "National Biologic Coordinators Day",
+   "slug": "national-biologic-coordinators-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day",
+   "summary": "National Biologic Coordinators Day on November 1 honors the vital healthcare professionals who guide patients through complex biologic treatments. Discover their impact."
+  },
+  {
+   "title": "National Brush Day",
+   "slug": "national-brush-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Children"
+   ],
+   "kind": "day",
+   "summary": "National Brush Day, observed every November 1, reminds children and parents about the crucial importance of oral hygiene. Discover fun ways to brush and keep teeth healthy."
+  },
+  {
+   "title": "National Calzone Day",
+   "slug": "national-calzone-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food",
+    "Italian Food"
+   ],
+   "kind": "day",
+   "summary": "National Calzone Day, celebrated every November 1, honors the beloved folded pizza filled with delicious ingredients. Discover its history, find deals, and learn how to make your own perfect calzone."
+  },
+  {
+   "title": "National Children’s Month",
+   "slug": "national-childrens-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Children",
+    "International"
+   ],
+   "kind": "month",
+   "summary": "National Children's Month in the Philippines celebrates children throughout November, focusing on their rights to health, education, and protection. Discover ways to support Filipino youth."
+  },
+  {
+   "title": "National Cinnamon Day",
+   "slug": "national-cinnamon-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Cooking",
+    "Food"
+   ],
+   "kind": "day",
+   "summary": "National Cinnamon Day on November 1 celebrates one of the world's oldest and most beloved spices. Discover its rich history, health benefits, and delicious uses in baking and cooking."
+  },
+  {
+   "title": "National Consciousness Month for Punctuality and Civility",
+   "slug": "national-consciousness-month-for-punctuality-and-civility",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Awareness",
+    "Obscure"
+   ],
+   "kind": "month",
+   "summary": "National Consciousness Month for Punctuality and Civility is observed throughout November in the Philippines, promoting the value of time and courteous conduct. Learn how to foster better habits."
+  },
+  {
+   "title": "National Cook For Your Pets Day",
+   "slug": "national-cook-for-your-pets-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Cooking",
+    "Pet",
+    "Pet Health"
+   ],
+   "kind": "day",
+   "summary": "National Cook For Your Pets Day on November 1 encourages pet owners to whip up homemade, vet-approved meals for their furry friends. Discover healthy recipes and celebrate your beloved companions."
+  },
+  {
+   "title": "National Deep Fried Clams Day",
+   "slug": "national-deep-fried-clams-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "American food",
+    "Cooking"
+   ],
+   "kind": "day",
+   "summary": "National Deep Fried Clams Day, on November 1, celebrates the crispy, golden seafood that's a New England staple. Discover its history, find deals, and learn how to fry up your own batch for a delicious culinary experience."
+  },
+  {
+   "title": "National Diabetes Month",
+   "slug": "national-diabetes-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "month",
+   "summary": "National Diabetes Month, observed every November, raises critical awareness about diabetes prevention, early detection, and management. Learn symptoms, risks, and how to live healthier."
+  },
+  {
+   "title": "National Entrepreneurship Month",
+   "slug": "national-entrepreneurship-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Careers",
+    "Financial"
+   ],
+   "kind": "month",
+   "summary": "National Entrepreneurship Month is observed every November, celebrating the innovative spirit of business founders. Discover resources, support, and success stories."
+  },
+  {
+   "title": "National Family Caregivers Month",
+   "slug": "national-family-caregivers-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Elderly",
+    "Family",
+    "Parents"
+   ],
+   "kind": "month",
+   "summary": "National Family Caregivers Month in November honors the millions who provide essential care for loved ones. Discover resources, support networks, and ways to recognize these vital individuals."
+  },
+  {
+   "title": "National Family Literacy Day",
+   "slug": "national-family-literacy-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Children",
+    "Educational",
+    "Family"
+   ],
+   "kind": "day",
+   "summary": "National Family Literacy Day on November 1 encourages families to read together, fostering strong bonds and vital literacy skills. Discover programs, resources, and ways to celebrate."
+  },
+  {
+   "title": "National Family Literacy Month",
+   "slug": "national-family-literacy-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Books",
+    "Educational",
+    "Family"
+   ],
+   "kind": "month",
+   "summary": "National Family Literacy Month in November encourages families to read together, fostering critical skills and strengthening bonds. Discover resources and activities to boost literacy in your home."
+  },
+  {
+   "title": "National Fig Week",
+   "slug": "national-fig-week",
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Appreciation",
+    "Fruit",
+    "Healthy Food"
+   ],
+   "kind": "range",
+   "summary": "National Fig Week runs from November 1 to 7, celebrating the versatile and nutritious fig. Discover delicious recipes, health benefits, and creative ways to enjoy this ancient fruit all week long. Join the festivities!"
+  },
+  {
+   "title": "National Fun with Fondue Month",
+   "slug": "national-fun-with-fondue-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cheese",
+    "Cooking",
+    "Food"
+   ],
+   "kind": "month",
+   "summary": "National Fun with Fondue Month celebrates the communal joy of melted cheese and chocolate throughout November. Discover recipes, deals, and ways to host your own fondue party."
+  },
+  {
+   "title": "National Gratitude Month",
+   "slug": "national-gratitude-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Awareness",
+    "Lifestyle"
+   ],
+   "kind": "month",
+   "summary": "National Gratitude Month, observed throughout November, encourages daily thankfulness for enhanced well-being. Discover ways to practice gratitude and its profound benefits for a happier, healthier life."
+  },
+  {
+   "title": "National Healthy Skin Month",
+   "slug": "national-healthy-skin-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "month",
+   "summary": "National Healthy Skin Month in November encourages proactive skincare and awareness of dermatological health. Learn to protect your skin, identify issues, and prevent disease."
+  },
+  {
+   "title": "National Home Care and Hospice Month",
+   "slug": "national-home-care-and-hospice-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Elderly",
+    "Family"
+   ],
+   "kind": "month",
+   "summary": "National Home Care and Hospice Month in November honors the dedicated professionals providing compassionate care and support to patients in their homes. Discover ways to recognize their vital work and impact."
+  },
+  {
+   "title": "National Inspirational Role Models Month",
+   "slug": "national-inspirational-role-models-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "month",
+   "summary": "National Inspirational Role Models Month, observed every November, celebrates individuals who positively influence and guide us. Discover how to honor and embody inspiring leadership."
+  },
+  {
+   "title": "National Life Writing Month",
+   "slug": "national-life-writing-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Lifestyle"
+   ],
+   "kind": "month",
+   "summary": "National Life Writing Month, celebrated every November, encourages individuals to pen their personal stories and memoirs. Discover tips and resources to document your unique journey."
+  },
+  {
+   "title": "National Marrow Awareness Month",
+   "slug": "national-marrow-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "month",
+   "summary": "National Marrow Awareness Month in November highlights the critical need for bone marrow and stem cell donors, honoring donors and medical advancements. Learn how to get involved and save lives."
+  },
+  {
+   "title": "National Medical Cannabis Week",
+   "slug": "national-medical-cannabis-week",
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "range",
+   "summary": "National Medical Cannabis Week, November 1-7, raises vital awareness for therapeutic cannabis access. Explore its benefits, destigmatize use, and support patient rights."
+  },
+  {
+   "title": "National Mia Day",
+   "slug": "national-mia-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [],
+   "kind": "day",
+   "summary": "National Mia Day celebrates everyone named Mia on November 1. Discover the name's meaning, its popularity, and creative ways to honor the Mias in your life. Join the appreciation!"
+  },
+  {
+   "title": "National Muscle Health Month",
+   "slug": "national-muscle-health-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Activities",
+    "Health"
+   ],
+   "kind": "month",
+   "summary": "National Muscle Health Month, observed each November, champions muscle as a vital organ for metabolism, immunity, and longevity. Discover how to prioritize strength for better health."
+  },
+  {
+   "title": "National Native American Heritage Month",
+   "slug": "american-heritage-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "American",
+    "Appreciation",
+    "Cultural"
+   ],
+   "kind": "month",
+   "summary": "National Native American Heritage Month, observed every November, honors the rich cultures, histories, and contributions of Indigenous peoples. Discover ways to celebrate."
+  },
+  {
+   "title": "National Novel Writing Month",
+   "slug": "national-novel-writing-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Books"
+   ],
+   "kind": "month",
+   "summary": "National Novel Writing Month (NaNoWriMo) challenges aspiring authors to write a 50,000-word novel during November. Join millions globally!"
+  },
+  {
+   "title": "National Pepper Month",
+   "slug": "national-pepper-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food"
+   ],
+   "kind": "month",
+   "summary": "National Pepper Month celebrates the vibrant world of peppers throughout November. Explore diverse varieties, discover new recipes, and embrace their culinary versatility. Spice up your palate!"
+  },
+  {
+   "title": "National Pinhole Gum Rejuvenation Month",
+   "slug": "national-pinhole-gum-rejuvenation-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases",
+    "Educational"
+   ],
+   "kind": "month",
+   "summary": "National Pinhole Gum Rejuvenation Month in November raises awareness for receding gums and the minimally invasive pinhole surgical technique. Learn about treatment options and gum health."
+  },
+  {
+   "title": "National Pomegranate Month",
+   "slug": "national-pomegranate-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food",
+    "Fruit",
+    "Healthy Food"
+   ],
+   "kind": "month",
+   "summary": "National Pomegranate Month celebrates the vibrant, nutrient-rich fruit throughout November. Discover its health benefits, culinary uses, and how to enjoy this ancient superfood."
+  },
+  {
+   "title": "National Prevent a Litter Month",
+   "slug": "national-prevent-a-litter-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Pet",
+    "Pet Health"
+   ],
+   "kind": "month",
+   "summary": "National Prevent a Litter Month, observed every November, highlights the importance of spaying and neutering pets. Learn how responsible pet ownership reduces overpopulation and ensures animal well-being."
+  },
+  {
+   "title": "National Pâté Day",
+   "slug": "national-pate-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Sweet Food"
+   ],
+   "kind": "day",
+   "summary": "National Pâté Day on November 1 celebrates the rich, savory delicacy of pâté. Discover its diverse forms, from creamy liver to rustic country styles. Explore delicious ways to enjoy this classic spread."
+  },
+  {
+   "title": "National Raisin Bread Month",
+   "slug": "national-raisin-bread-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Food"
+   ],
+   "kind": "month",
+   "summary": "National Raisin Bread Month is celebrated throughout November, honoring the sweet, spiced treat. Discover its history, how to enjoy it, and where to find the best loaves."
+  },
+  {
+   "title": "National Repair Done Right Month",
+   "slug": "national-repair-done-right-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Awareness"
+   ],
+   "kind": "month",
+   "summary": "National Repair Done Right Month, observed throughout November, celebrates skilled repair workers for mobile devices, electronics, and appliances. Discover how to find reliable services and protect your investments."
+  },
+  {
+   "title": "National Rice Awareness Month",
+   "slug": "national-rice-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "month",
+   "summary": "National Rice Awareness Month, observed every November in the Philippines, champions healthier, locally-produced rice. Discover its importance and how to support Filipino farmers."
+  },
+  {
+   "title": "National Roasting Month",
+   "slug": "national-roasting-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking"
+   ],
+   "kind": "month",
+   "summary": "National Roasting Month in November celebrates the dry-heat cooking method perfect for meats and vegetables. Discover recipes, tips, and deals to warm your kitchen all month long."
+  },
+  {
+   "title": "National Scholarship Month",
+   "slug": "national-scholarship-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Children",
+    "Education",
+    "Parents"
+   ],
+   "kind": "month",
+   "summary": "National Scholarship Month, observed each November, encourages students to find and apply for scholarships to fund their education. Discover resources and tips to secure debt-free college funding."
+  },
+  {
+   "title": "National Vinegar Day",
+   "slug": "national-vinegar-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food"
+   ],
+   "kind": "day",
+   "summary": "National Vinegar Day on November 1 celebrates the versatile kitchen staple, from culinary uses to cleaning hacks. Discover its history, types, and surprising benefits."
+  },
+  {
+   "title": "No-Shave November",
+   "slug": "no-shave-november",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Activities",
+    "Lifestyle"
+   ],
+   "kind": "month",
+   "summary": "No-Shave November is a month-long campaign throughout November dedicated to raising cancer awareness and funds. Participants forgo shaving to embrace hair many cancer patients lose, donating grooming expenses to support research and education."
+  },
+  {
+   "title": "Peanut Butter Lovers Month",
+   "slug": "peanut-butter-lovers-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food",
+    "Sweet Food"
+   ],
+   "kind": "month",
+   "summary": "Peanut Butter Lovers Month in November celebrates the creamy, crunchy spread. Discover recipes, deals, and fun facts about this beloved pantry staple all month long."
+  },
+  {
+   "title": "Pet Cancer Awareness Month",
+   "slug": "pet-cancer-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Awareness",
+    "Pet",
+    "Pet Health"
+   ],
+   "kind": "month",
+   "summary": "Pet Cancer Awareness Month is observed throughout November, raising vital awareness about prevention, early detection, and treatment for our beloved animals. Learn how to support pets and their families."
+  },
+  {
+   "title": "Pet Diabetes Month",
+   "slug": "pet-diabetes-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Pet",
+    "Pet Health"
+   ],
+   "kind": "month",
+   "summary": "Pet Diabetes Month is observed throughout November, raising awareness for this lifelong condition affecting dogs and cats. Learn symptoms, management, and how to support pet health."
+  },
+  {
+   "title": "Philippine Book Development Month",
+   "slug": "philippine-book-development-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Awareness",
+    "Books"
+   ],
+   "kind": "month",
+   "summary": "Philippine Book Development Month celebrates Filipino literature and authors every November. Discover local talent, explore new genres, and support the vibrant publishing industry."
+  },
+  {
+   "title": "Prime Meridian Day",
+   "slug": "prime-meridian-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Environment",
+    "Historical"
+   ],
+   "kind": "day",
+   "summary": "Prime Meridian Day, observed annually on November 1, celebrates the invisible line of 0° longitude in Greenwich, England, that defines global time zones and navigation. Discover its historical significance and modern-day impact."
+  },
+  {
+   "title": "PTA Healthy Lifestyles Month",
+   "slug": "pta-healthy-lifestyles-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Children"
+   ],
+   "kind": "month",
+   "summary": "PTA Healthy Lifestyles Month takes place every November, encouraging families and schools to prioritize physical activity and balanced nutrition. Discover how to promote well-being."
+  },
+  {
+   "title": "Puducherry Liberation Day",
+   "slug": "puducherry-liberation-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic",
+    "Indian Holidays"
+   ],
+   "kind": "day",
+   "summary": "Puducherry Liberation Day on November 1 commemorates the 1954 transfer of French India to the Republic of India. Discover its history and how the union territory celebrates."
+  },
+  {
+   "title": "Scented Candle Day",
+   "slug": "scented-candle-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Fun",
+    "International"
+   ],
+   "kind": "day",
+   "summary": "Scented Candle Day on November 1 invites you to relax with delightful aromas. Discover the calming power of fragrance, explore new scents, and unwind. Find deals on your favorite candles."
+  },
+  {
+   "title": "Stomach Cancer Awareness Month",
+   "slug": "stomach-cancer-awareness-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "month",
+   "summary": "Stomach Cancer Awareness Month in November educates on early detection, symptoms, and prevention. Learn how to support research and advocacy efforts. Join the fight against gastric cancer."
+  },
+  {
+   "title": "Traditional and Alternative Health Care Month",
+   "slug": "traditional-and-alternative-health-care-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Educational"
+   ],
+   "kind": "month",
+   "summary": "Traditional and Alternative Health Care Month is observed throughout November, recognizing the importance of diverse healing practices. Learn about its origins and impact."
+  },
+  {
+   "title": "World Communication Week",
+   "slug": "world-communication-week",
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Historical",
+    "Lifestyle",
+    "Technology"
+   ],
+   "kind": "range",
+   "summary": "World Communication Week, observed annually from November 1–7, highlights the power of effective communication in all its forms. Explore its history, impact, and ways to improve your connections through various channels."
+  },
+  {
+   "title": "World Vegan Day",
+   "slug": "world-vegan-day",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Environment",
+    "Food",
+    "Healthy Food"
+   ],
+   "kind": "day",
+   "summary": "World Vegan Day, celebrated every November 1, promotes a plant-based lifestyle for animal welfare, health, and environmental benefits. Discover its history and how to participate."
+  },
+  {
+   "title": "Worldwide Bereaved Siblings Month",
+   "slug": "worldwide-bereaved-siblings-month",
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Family",
+    "International"
+   ],
+   "kind": "month",
+   "summary": "Worldwide Bereaved Siblings Month is observed every November, dedicated to those who have lost a sibling. This month offers support and resources for navigating grief."
+  },
+  {
+   "title": "All Souls Day",
+   "slug": "souls-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Christian"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "All Souls Day (Brazil)",
+   "slug": "all-souls-day-brazil",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Federal",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Arrival of Indentured Labourers",
+   "slug": "arrival-of-indentured-labourers",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Federal"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Be the Impact Day",
+   "slug": "be-the-impact-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Broadcast Traffic Professionals Day",
+   "slug": "broadcast-traffic-professionals-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "American",
+    "Awareness",
+    "Careers"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Day of the Dead",
+   "slug": "day-of-the-dead",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Cultural",
+    "Family",
+    "Mexican"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Dynamic Harmlessness Day",
+   "slug": "dynamic-harmlessness-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Awareness",
+    "Healthy Food",
+    "Vegetable"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Election Day",
+   "slug": "election-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "American",
+    "Civic"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Feast of St. Giusto",
+   "slug": "feast-of-st-giusto",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Christian",
+    "Cultural Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day to End Impunity for Crimes Against Journalists",
+   "slug": "international-day-to-end-impunity-for-crimes-against-journalists",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "International",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Look for Circles Day",
+   "slug": "look-for-circles-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Weird National"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Deviled Egg Day",
+   "slug": "national-deviled-egg-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Ohio Day",
+   "slug": "national-ohio-day",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "American",
+    "Civic",
+    "Federal"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cliche Day",
+   "slug": "cliche-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Culture Day Japan",
+   "slug": "culture-day-japan",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Appreciation",
+    "Cultural"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Dominican Independence Day",
+   "slug": "dominican-independence-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Appreciation",
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Give Someone a Dollar Day",
+   "slug": "give-someone-a-dollar-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Awareness",
+    "Friendship",
+    "Love"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Independence of Cuenca",
+   "slug": "independence-of-cuenca-holiday",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Jellyfish Day",
+   "slug": "jellyfish-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Awareness",
+    "International",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Accessory Day",
+   "slug": "national-accessory-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Fashion"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Homemaker Day",
+   "slug": "national-homemaker-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Family",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Housewife Day",
+   "slug": "national-housewife-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Family",
+    "Lifestyle",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Sandwich Day",
+   "slug": "national-sandwich-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Separation Day",
+   "slug": "separation-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Cultural Holidays",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Smart Home Day",
+   "slug": "smart-home-day",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "International",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Victory Day Maldives",
+   "slug": "victory-day-maldives",
+   "start": "2027-11-03",
+   "end": "2027-11-03",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic",
+    "Federal"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Flag Day in Panama",
+   "slug": "flag-day-in-panama",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Candy Day",
+   "slug": "national-candy-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Candy",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Chicken Lady Day",
+   "slug": "national-chicken-lady-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Educational",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Day of Community Service",
+   "slug": "national-day-of-community-service",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Environment",
+    "Federal"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Easy-Bake Oven Day",
+   "slug": "national-easy-bake-oven-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Baking",
+    "Children"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Waiting for the Barbarians Day",
+   "slug": "national-waiting-for-the-barbarians-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Books"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Roast Dinner Day",
+   "slug": "roast-dinner-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Russia's Day of Unity",
+   "slug": "russias-day-of-unity",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Cultural",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Use Your Common Sense Day",
+   "slug": "use-your-common-sense-day",
+   "start": "2027-11-04",
+   "end": "2027-11-04",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Awareness",
+    "Crazy"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "American Football Day",
+   "slug": "american-football-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities",
+    "Sports"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Bonfire Night",
+   "slug": "bonfire-night",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Colón Day in Panama",
+   "slug": "colon-day-in-panama",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Gunpowder Day",
+   "slug": "gunpowder-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Guy Fawke's Night",
+   "slug": "guy-fawkes-night",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Chinese Takeout Day",
+   "slug": "national-chinese-takeout-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Appreciation",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Controlled Environment Certifier Day",
+   "slug": "national-controlled-environment-certifier-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Appreciation",
+    "Educational",
+    "Safety"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Love Your Red Hair Day",
+   "slug": "national-love-your-red-hair-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Fun",
+    "Obscure"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Redhead Day",
+   "slug": "national-redhead-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Fashion",
+    "Fun"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Tsunami Awareness Day",
+   "slug": "world-tsunami-awareness-day",
+   "start": "2027-11-05",
+   "end": "2027-11-05",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Environment"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day for Preventing the Exploitation of the Environment in War and Armed Conflict",
+   "slug": "international-day-for-preventing-the-exploitation-of-the-environment-in-war-and-armed-conflict",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Environment",
+    "International",
+    "Safety"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Marooned Without a Compass Day",
+   "slug": "marooned-without-a-compass-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Educational",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Basketball Day",
+   "slug": "national-basketball-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "American",
+    "Sports"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Ladies Learning Code Day",
+   "slug": "national-ladies-learning-code-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Technology",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Nacho Day",
+   "slug": "national-nacho-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food",
+    "Mexican food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Report Home Health Care Fraud Day",
+   "slug": "national-report-home-health-care-fraud-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Saxophone Day",
+   "slug": "national-saxophone-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Hobby",
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Team Manager Day",
+   "slug": "national-team-manager-day",
+   "start": "2027-11-06",
+   "end": "2027-11-06",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Career",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Daylight Saving Day",
+   "slug": "daylight-savings-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Hug a Bear Day",
+   "slug": "hug-a-bear-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "American",
+    "Obscure"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Bittersweet Chocolate with Almonds Day",
+   "slug": "national-bittersweet-chocolate-with-almonds-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Candy",
+    "Chocolate"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Book Award Week",
+   "slug": "national-book-award-week",
+   "start": "2027-11-07",
+   "end": "2027-11-13",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Books"
+   ],
+   "kind": "range",
+   "summary": "National Book Award Week, November 7–13, celebrates American literature and its future. Explore the annual literary awards, honor authors, and delve into the world of books. Support literacy and discover new voices."
+  },
+  {
+   "title": "National Cancer Awareness Day",
+   "slug": "national-cancer-awareness-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Canine Lymphoma Awareness Day",
+   "slug": "national-canine-lymphoma-awareness-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Pet"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Programmatic Advertising Day",
+   "slug": "national-programmatic-advertising-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "American",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Retinol Day",
+   "slug": "national-retinol-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Lifestyle",
+    "Obscure"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Notary Public Day",
+   "slug": "notary-public-day",
+   "start": "2027-11-07",
+   "end": "2027-11-07",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Career",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Abet and Aid Punsters Day",
+   "slug": "abet-and-aid-punsters-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities",
+    "Funny"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cook Something Bold and Pungent Day",
+   "slug": "cook-something-bold-and-pungent-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Activities",
+    "Cooking",
+    "Funny"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day of Radiology",
+   "slug": "international-day-of-radiology",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Appreciation",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Cappuccino Day",
+   "slug": "national-cappuccino-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Beverage",
+    "Dessert"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Dunce Day",
+   "slug": "national-dunce-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Fun",
+    "Funny"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Harvey Wallbanger Day",
+   "slug": "national-harvey-wallbanger-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Drinking",
+    "Liquor"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Leon Day",
+   "slug": "national-leon-day-2",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Parents as Teachers Day",
+   "slug": "national-parents-as-teachers-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Children",
+    "Educational",
+    "Parents"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National STEM/STEAM Day",
+   "slug": "national-stem-steam-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Educational",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "NYC Kidney Walk",
+   "slug": "nyc-kidney-walk",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Talk Money Day",
+   "slug": "talk-money-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Financial",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Pianist Day",
+   "slug": "world-pianist-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "International",
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Radiography Day",
+   "slug": "world-radiography-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Appreciation",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Town Planning Day",
+   "slug": "world-town-planning-day",
+   "start": "2027-11-08",
+   "end": "2027-11-08",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation",
+    "Careers"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Brian Holland Legacy Day",
+   "slug": "brian-holland-legacy-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Awareness",
+    "LGBTQ"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "British Pudding Day",
+   "slug": "british-pudding-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cambodia Independence Day",
+   "slug": "cambodia-independence-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Carl Sagan Day",
+   "slug": "carl-sagan-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Chaos Never Dies Day",
+   "slug": "chaos-never-dies-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "American",
+    "Crazy",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Eleven09 Day",
+   "slug": "eleven09-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "American",
+    "Appreciation",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Geriatric Tooth Fairy Day",
+   "slug": "geriatric-tooth-fairy-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Elderly"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Go to an Art Museum Day",
+   "slug": "go-art-museum-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Activities",
+    "Fun"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Microtia Awareness Day",
+   "slug": "microtia-awareness-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Louisiana Day",
+   "slug": "national-louisiana-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "American",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Scrapple Day",
+   "slug": "national-scrapple-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Comfort Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Freedom Day",
+   "slug": "world-freedom-day",
+   "start": "2027-11-09",
+   "end": "2027-11-09",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Historical",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Area Code Day",
+   "slug": "area-code-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "American",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Day of the “Primer Grito de Independencia”",
+   "slug": "day-of-the-primer-grito-de-independencia",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Forget Me Not Day",
+   "slug": "forget-not-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Appreciation",
+    "Civic",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Accounting Day",
+   "slug": "international-accounting-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Career",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Marine Corps Birthday",
+   "slug": "marine-corps-birthday",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Vanilla Cupcake Day",
+   "slug": "national-vanilla-cupcake-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Sesame Street Day",
+   "slug": "sesame-street-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "USMC Day",
+   "slug": "usmc-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "American",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Immunization Day",
+   "slug": "world-immunization-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Keratoconus Day",
+   "slug": "world-keratoconus-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Science Day",
+   "slug": "world-science-day",
+   "start": "2027-11-10",
+   "end": "2027-11-10",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Environment",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Angola Independence Day",
+   "slug": "angola-independence-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Cultural",
+    "Festivities"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Armistice Day (Martinique)",
+   "slug": "armistice-day-martinique",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Armistice Day (Saint Barthelemy)",
+   "slug": "armistice-day-saint-barthelemy",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic",
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Death/Duty Day",
+   "slug": "death-duty-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Fasching",
+   "slug": "fasching-2",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Cultural",
+    "Festivities"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "French Armistice Day",
+   "slug": "french-armistice-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "French",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "French Guiana Armistice Day",
+   "slug": "french-guiana-armistice-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Metal Day",
+   "slug": "metal-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Music",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Education Day",
+   "slug": "national-education-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Indiana Day",
+   "slug": "national-indiana-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Appreciation",
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Lei Day",
+   "slug": "national-lei-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Origami Day",
+   "slug": "national-origami-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Appreciation",
+    "Hobby"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Sundae Day",
+   "slug": "national-sundae-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Pocky Day",
+   "slug": "pocky-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cultural",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "PPUR Day",
+   "slug": "ppur-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Conservation",
+    "Environment"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Remembrance Day",
+   "slug": "remembrance-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Remembrance Day Australia",
+   "slug": "remembrance-day-australia",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Awareness",
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Singles Day",
+   "slug": "singles-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "St. Martin’s Day",
+   "slug": "st-martins-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Christian"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Veterans Day",
+   "slug": "veterans-day",
+   "start": "2027-11-11",
+   "end": "2027-11-11",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "American Fancy Rat & Mouse Day",
+   "slug": "american-fancy-rat-mouse-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "American"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Chicken Soup for the Soul Day",
+   "slug": "chicken-soup-for-the-soul-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Lifestyle",
+    "Mental Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National French Dip Day",
+   "slug": "national-french-dip-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "American",
+    "Fast Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Happy Hour Day",
+   "slug": "national-happy-hour-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Pizza with the Works Except Anchovies Day",
+   "slug": "national-pizza-with-the-works-except-anchovies-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Fast Food",
+    "Italian Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Pneumonia Day",
+   "slug": "world-pneumonia-day",
+   "start": "2027-11-12",
+   "end": "2027-11-12",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Diseases"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Dream Destination Day",
+   "slug": "national-dream-destination-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Hug a Musician Day",
+   "slug": "national-hug-musician-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Friendship",
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Indian Pudding Day",
+   "slug": "national-indian-pudding-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Cultural",
+    "Dessert"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Sadie Hawkins Day",
+   "slug": "sadie-hawkins-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Crazy",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Symphonic Metal Day",
+   "slug": "symphonic-metal-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Kindness Day",
+   "slug": "world-kindness-day",
+   "start": "2027-11-13",
+   "end": "2027-11-13",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Friendship",
+    "Mental Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Children's Day",
+   "slug": "childrens-day-india",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Educational",
+    "Indian Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Girls Day",
+   "slug": "international-girls-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Educational",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Loosen Up Lighten Up Day",
+   "slug": "loosen-up-lighten-up-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Lifestyle",
+    "Mental Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National American Teddy Bear Day",
+   "slug": "national-american-teddy-bear-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Children",
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Family PJ Day",
+   "slug": "national-family-pj-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Family",
+    "Fashion"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Pickle Day",
+   "slug": "national-pickle-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Seat Belt Day",
+   "slug": "national-seat-belt-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Safety"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Spicy Guacamole Day",
+   "slug": "national-spicy-guacamole-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "American",
+    "Food",
+    "Mexican food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Operating Room Nurse Day",
+   "slug": "operating-room-nurse-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Career",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Diabetes Day",
+   "slug": "world-diabetes-day",
+   "start": "2027-11-14",
+   "end": "2027-11-14",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "America Recycles Day",
+   "slug": "america-recycles-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "American",
+    "Conservation",
+    "Environment"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Day of the Imprisoned Writer",
+   "slug": "day-of-the-imprisoned-writer",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Govardhan Puja",
+   "slug": "govardhan-puja",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Hindu",
+    "Indian Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "I Love to Write Day",
+   "slug": "i-love-to-write-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Activities",
+    "Hobby",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Ample Time Day",
+   "slug": "national-ample-time-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "American",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Bundt Day",
+   "slug": "national-bundt-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Camp T-Shirt Day",
+   "slug": "national-camp-t-shirt-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Fashion",
+    "Summer"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Clean Out Your Refrigerator Day",
+   "slug": "national-clean-out-your-refrigerator-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Drummer Day",
+   "slug": "national-drummer-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Career",
+    "Music",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Family Civility Day",
+   "slug": "national-family-civility-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Philanthropy Day",
+   "slug": "national-philanthropy-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Civic"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Raisin Bran Cereal Day",
+   "slug": "national-raisin-bran-cereal-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Breakfast",
+    "Healthy Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Recycling Day",
+   "slug": "national-recycling-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Environment"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Spicy Hermit Cookie Day",
+   "slug": "national-spicy-hermit-cookie-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Pack Your Mom's Lunch Day",
+   "slug": "pack-your-moms-lunch-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Cooking",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Republic Proclamation Day",
+   "slug": "republic-proclamation-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Steve Irwin Day",
+   "slug": "steve-irwin-day",
+   "start": "2027-11-15",
+   "end": "2027-11-15",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Celebrity",
+    "Conservation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Bhai Dooj",
+   "slug": "bhai-dooj",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Hindu"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Have a Party with your Bear Day",
+   "slug": "have-a-party-with-your-bear-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Children"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day For Tolerance",
+   "slug": "international-day-for-tolerance",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Friendship"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Black Marketers Day",
+   "slug": "national-black-marketers-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Careers"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Button Day",
+   "slug": "national-button-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Fashion",
+    "Hobby"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Charles Day",
+   "slug": "national-charles-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Clarinet Day",
+   "slug": "national-clarinet-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Hobby",
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Fast Food Day",
+   "slug": "national-fast-food-day",
+   "start": "2027-11-16",
+   "end": "2027-11-16",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Fast Food",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Students Day",
+   "slug": "international-students-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Educational",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Baklava Day",
+   "slug": "national-baklava-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Dessert"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Hiking Day",
+   "slug": "national-hiking-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Environment",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Homemade Bread Day",
+   "slug": "national-homemade-bread-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Testosterone Awareness Day",
+   "slug": "national-testosterone-awareness-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Unfriend Day",
+   "slug": "national-unfriend-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Mental Health",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Prematurity Day",
+   "slug": "world-prematurity-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Zinfandel Day",
+   "slug": "zinfandel-day",
+   "start": "2027-11-17",
+   "end": "2027-11-17",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Beverage",
+    "Drinking",
+    "Liquor"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Apple Cider Day",
+   "slug": "apple-cider-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Beverage",
+    "Drinking",
+    "Fruit"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Battle of Vertières Day",
+   "slug": "battle-of-vertieres-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Civic",
+    "Historical",
+    "Military"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Occult Day",
+   "slug": "international-occult-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Obscure",
+    "Pagan"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Latvia Independence Day",
+   "slug": "latvia-independence-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Married to a Scorpio Support Day",
+   "slug": "married-to-a-scorpio-support-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Funny",
+    "Love"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Mickey Mouse Birthday",
+   "slug": "mickey-mouse-birthday",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Children",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Mickey Mouse Day",
+   "slug": "mickey-mouse-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Minnie Mouse Birthday",
+   "slug": "minnie-mouse-birthday",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Children",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Princess Day",
+   "slug": "national-princess-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Children",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Vichyssoise Day",
+   "slug": "national-vichyssoise-day",
+   "start": "2027-11-18",
+   "end": "2027-11-18",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Comfort Food",
+    "Cooking",
+    "French"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Antibiotic Awareness Week",
+   "slug": "world-antibiotic-awareness-week",
+   "start": "2027-11-18",
+   "end": "2027-11-24",
+   "category": "Health",
+   "categories": [
+    "Health"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "range",
+   "summary": "World Antibiotic Awareness Week runs every second Monday in November, highlighting the urgent threat of antibiotic resistance. Learn how to use antibiotics responsibly and support global health efforts."
+  },
+  {
+   "title": "Discovery of Puerto Rico Day",
+   "slug": "discovery-of-puerto-rico-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Garifuna Settlement Day",
+   "slug": "garifuna-settlement-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Appreciation",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Journalist Day",
+   "slug": "international-journalist-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Careers",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Men’s Day",
+   "slug": "international-mens-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Family",
+    "Friendship"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Monaco National Day",
+   "slug": "monaco-national-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Educational",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Camp Day",
+   "slug": "national-camp-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities",
+    "Environment",
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Carbonated Beverage With Caffeine Day",
+   "slug": "national-carbonated-beverage-with-caffeine-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Beverage",
+    "Drinking",
+    "Lifestyle"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Have A Bad Day Day",
+   "slug": "have-a-bad-day-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Crazy",
+    "Funny",
+    "Weird National"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Integration Day",
+   "slug": "national-integration-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Indian Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Lewis Day",
+   "slug": "national-lewis-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Play Monopoly Day",
+   "slug": "national-play-monopoly-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "American",
+    "Family",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Women Entrepreneurship Day",
+   "slug": "women-entrepreneurship-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Careers",
+    "Women",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Women’s Entrepreneurship Day",
+   "slug": "womens-entrepreneurship-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "International",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Toilet Day",
+   "slug": "world-toilet-day",
+   "start": "2027-11-19",
+   "end": "2027-11-19",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Africa Industrialization Day",
+   "slug": "africa-industrialization-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Awareness",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "African Industrialization Day",
+   "slug": "african-industrialization-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Black Consciousness Day",
+   "slug": "black-consciousness-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Future Teachers of America Day",
+   "slug": "future-teachers-of-america-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Hug a Runner Day",
+   "slug": "international-hug-a-runner-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "International",
+    "Sports"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Name Your PC Day",
+   "slug": "name-your-pc-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Friendship",
+    "Fun",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Absurdity Day",
+   "slug": "national-absurdity-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Funny",
+    "Obscure"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Child's Day",
+   "slug": "national-childs-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Awareness",
+    "Children",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Game & Puzzle Week",
+   "slug": "national-game-puzzle-week",
+   "start": "2027-11-20",
+   "end": "2027-11-26",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities",
+    "Fun"
+   ],
+   "kind": "range",
+   "summary": "National Game & Puzzle Week, from November 20-26, encourages families to connect over board games, jigsaw puzzles, and word challenges. Discover ways to celebrate."
+  },
+  {
+   "title": "National Lucia Day",
+   "slug": "national-lucia-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Pay Back Your Parents Day",
+   "slug": "national-pay-back-parents-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Children",
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Peanut Butter Fudge Day",
+   "slug": "national-peanut-butter-fudge-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Chocolate",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Sovereignty Day",
+   "slug": "national-sovereignty-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Appreciation",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Revolution Day (Mexico)",
+   "slug": "revolution-day-mexico",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Transgender Day of Remembrance",
+   "slug": "transgender-day-of-remembrance",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "LGBTQ"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Universal Children’s Day",
+   "slug": "universal-childrens-day",
+   "start": "2027-11-20",
+   "end": "2027-11-20",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Children",
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Alascattalo Day",
+   "slug": "alascattalo-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Crazy",
+    "Funny",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "False Confession Day",
+   "slug": "false-confession-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Funny",
+    "Weird National"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Gingerbread Cookie Day",
+   "slug": "national-gingerbread-cookie-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Festivities",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Stuffing Day",
+   "slug": "national-stuffing-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Red Mitten Day",
+   "slug": "red-mitten-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Canadian",
+    "Sports"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Fisheries Day",
+   "slug": "world-fisheries-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Conservation",
+    "Environment"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Hello Day",
+   "slug": "world-hello-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Friendship"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Television Day",
+   "slug": "world-television-day",
+   "start": "2027-11-21",
+   "end": "2027-11-21",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Aron Day",
+   "slug": "aron-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Go For A Ride Day",
+   "slug": "go-for-a-ride-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Housing Day",
+   "slug": "housing-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Canadian"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Humane Society Anniversary Day",
+   "slug": "humane-society-anniversary-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Pet",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Lebanon Independence Day",
+   "slug": "lebanon-independence-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Love Your Freckles Day",
+   "slug": "love-freckles-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Obscure"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Amelia Day",
+   "slug": "national-amelia-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Cranberry Relish Day",
+   "slug": "national-cranberry-relish-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Festivities",
+    "Fruit"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Larimar Day",
+   "slug": "national-larimar-day",
+   "start": "2027-11-22",
+   "end": "2027-11-22",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Appreciation",
+    "Cultural",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Eat A Cranberry Day",
+   "slug": "eat-a-cranberry-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Fruit",
+    "Healthy Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Fibonacci Day",
+   "slug": "fibonacci-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Educational",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Labor Appreciation Day",
+   "slug": "labor-appreciation-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Cultural",
+    "Federal",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Cashew Day",
+   "slug": "national-cashew-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Cooking",
+    "Healthy Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Espresso Day",
+   "slug": "national-espresso-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Beverage",
+    "Breakfast"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Thankful For My Dog Day",
+   "slug": "thankful-for-my-dog-day",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "American",
+    "Dog",
+    "Pet"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Wolfenoot",
+   "slug": "wolfenoot",
+   "start": "2027-11-23",
+   "end": "2027-11-23",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Dog",
+    "Festivities",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Celebrate Your Unique Talent Day",
+   "slug": "celebrate-your-unique-talent-day",
+   "start": "2027-11-24",
+   "end": "2027-11-24",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Activities",
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "D.B. Cooper Day",
+   "slug": "d-b-cooper-day",
+   "start": "2027-11-24",
+   "end": "2027-11-24",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "American",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Sardines Day",
+   "slug": "national-sardines-day",
+   "start": "2027-11-24",
+   "end": "2027-11-24",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Healthy Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "18 Day Campaign to End VAW",
+   "slug": "18-day-campaign-to-end-vaw",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Safety",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Blasé Day",
+   "slug": "blase-day",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Obscure",
+    "Weird National"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day for the Elimination of Violence Against Women",
+   "slug": "international-day-for-the-elimination-of-violence-against-women",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Mental Health",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Day of Bosnia & Herzigovina",
+   "slug": "national-day-of-bosnia-herzigovina",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Educational",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Parfait Day",
+   "slug": "national-parfait-day",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Dessert",
+    "Fruit",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Play Day with Dad",
+   "slug": "national-play-day-with-dad",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Relationship",
+   "categories": [
+    "Relationship"
+   ],
+   "tags": [
+    "Family"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Shopping Reminder Day",
+   "slug": "shopping-reminder-day",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Activities",
+    "Lifestyle",
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Suriname Independence Day",
+   "slug": "suriname-independence-day",
+   "start": "2027-11-25",
+   "end": "2027-11-25",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Anti Obesity Day",
+   "slug": "anti-obesity-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "American",
+    "Awareness",
+    "Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Black Friday",
+   "slug": "black-friday",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Buy Nothing Day",
+   "slug": "buy-nothing-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Financial",
+    "Lifestyle",
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Good Grief Day",
+   "slug": "good-grief-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Appreciation",
+    "Pop Culture"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Cake Day",
+   "slug": "international-cake-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Cake Day",
+   "slug": "national-cake-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Festivities",
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Heath Day",
+   "slug": "national-heath-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Law Day",
+   "slug": "national-law-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Indian Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "World Lewis Day",
+   "slug": "world-lewis-day",
+   "start": "2027-11-26",
+   "end": "2027-11-26",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Wildlife"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Lancashire Day",
+   "slug": "lancashire-day",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "",
+   "categories": [],
+   "tags": [
+    "Civic",
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Bavarian Cream Pie Day",
+   "slug": "national-bavarian-cream-pie-day",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Baking",
+    "Dessert",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Craft Jerky Day",
+   "slug": "national-craft-jerky-day",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Fast Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Tree Week",
+   "slug": "national-tree-week",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Conservation",
+    "Educational",
+    "Environment"
+   ],
+   "kind": "day",
+   "summary": "National Tree Week, from November 27 to December 5, is the U.K.'s largest tree celebration, encouraging planting and appreciation for trees. Discover ways to support conservation efforts and combat biodiversity loss."
+  },
+  {
+   "title": "Pins and Needles Day",
+   "slug": "pins-and-needles-day",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Music",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Small Business Saturday",
+   "slug": "small-business-saturday",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Turtle Adoption Day",
+   "slug": "turtle-adoption-day",
+   "start": "2027-11-27",
+   "end": "2027-11-27",
+   "category": "Animal",
+   "categories": [
+    "Animal"
+   ],
+   "tags": [
+    "Awareness",
+    "Conservation",
+    "Pet"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Albania Independence Day",
+   "slug": "albania-independence-day",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Educational",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cyber Safety Sunday",
+   "slug": "cyber-safety-sunday",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Safety"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "First Sunday of Advent",
+   "slug": "first-sunday-of-advent",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Catholic",
+    "Christian",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Shift Worker Sunday",
+   "slug": "international-shift-worker-sunday",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Appreciation",
+   "categories": [
+    "Appreciation"
+   ],
+   "tags": [
+    "Appreciation"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Mauritania Independence Day",
+   "slug": "mauritania-independence-day",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Appreciation",
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National French Toast Day",
+   "slug": "national-french-toast-day",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Red Planet Day",
+   "slug": "red-planet-day",
+   "start": "2027-11-28",
+   "end": "2027-11-28",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Educational",
+    "International",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Chadwick Boseman Day",
+   "slug": "chadwick-boseman-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Celebrity",
+    "Movie"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cyber Monday",
+   "slug": "cyber-monday",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Shopping"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Electronic Greetings Day",
+   "slug": "electronic-greetings-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Appreciation",
+    "Fun",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day of Solidarity with the Palestinian People",
+   "slug": "international-day-of-solidarity-with-the-palestinian-people",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Cultural",
+    "International",
+    "Religious"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "International Day of Solidarity with the Palestinian People",
+   "slug": "international-day-of-solidarity-with-the-palestinian-people-2",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Isdal Woman Day",
+   "slug": "isdal-woman-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Lemon Cream Pie Day",
+   "slug": "national-lemon-cream-pie-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Square Dancing Day",
+   "slug": "square-dancing-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Activities"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Throw Out Your Leftovers Day",
+   "slug": "throw-out-your-leftovers-day",
+   "start": "2027-11-29",
+   "end": "2027-11-29",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Food",
+    "Health"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Barbados Independence Day",
+   "slug": "barbados-independence-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Federal",
+   "categories": [
+    "Federal"
+   ],
+   "tags": [
+    "Civic",
+    "Cultural Holidays",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Bonifacio Day",
+   "slug": "bonifacio-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Cultural",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Cities for Life Day",
+   "slug": "cities-for-life-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Federal",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Day of Remembrance for all Victims of Chemical Warfare",
+   "slug": "day-of-remembrance-for-all-victims-of-chemical-warfare",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Cause",
+   "categories": [
+    "Cause"
+   ],
+   "tags": [
+    "Awareness",
+    "International"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Guru Nanak Jayanti",
+   "slug": "guru-nanak-jayanti",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Religious",
+   "categories": [
+    "Religious"
+   ],
+   "tags": [
+    "Indian Holidays"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Meth Awareness Day",
+   "slug": "meth-awareness-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "",
+   "categories": [],
+   "tags": [
+    "Awareness",
+    "Educational"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Computer Security Day",
+   "slug": "national-computer-security-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Safety",
+    "Technology"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Mason Jar Day",
+   "slug": "national-mason-jar-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Activities",
+    "Cooking"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Mississippi Day",
+   "slug": "national-mississippi-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "American",
+    "Civic",
+    "Historical"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Mousse Day",
+   "slug": "national-mousse-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Food & Beverage",
+   "categories": [
+    "Food & Beverage"
+   ],
+   "tags": [
+    "Chocolate",
+    "Dessert",
+    "Sweet Food"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Personal Space Day",
+   "slug": "national-personal-space-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "National Stay at Home Because You're Well Day",
+   "slug": "national-stay-at-home-because-youre-well-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Fun",
+   "categories": [
+    "Fun"
+   ],
+   "tags": [
+    "Lifestyle",
+    "Mental Health",
+    "Work"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Native Women's Equal Pay Day",
+   "slug": "native-womens-equal-pay-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Special Interest",
+   "categories": [
+    "Special Interest"
+   ],
+   "tags": [
+    "Awareness",
+    "Financial",
+    "Women"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "Perpetual Youth Day",
+   "slug": "perpetual-youth-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Arts & Entertainment",
+   "categories": [
+    "Arts & Entertainment"
+   ],
+   "tags": [
+    "Appreciation",
+    "Birthdays",
+    "Music"
+   ],
+   "kind": "day"
+  },
+  {
+   "title": "St. Andrew's Day",
+   "slug": "st-andrews-day",
+   "start": "2027-11-30",
+   "end": "2027-11-30",
+   "category": "Cultural",
+   "categories": [
+    "Cultural"
+   ],
+   "tags": [
+    "Christian",
+    "Festivities",
+    "Historical"
+   ],
+   "kind": "day"
   }
  ],
  "range_cache": {
@@ -134019,6 +139905,537 @@
   },
   "grandparents-week@2027-10-27": {
    "summary": "Grandparents Week, observed annually from October 27 to November 1 in New Zealand, celebrates the invaluable dedication and love grandparents provide. Discover ways to honor them."
+  },
+  "all-saints-day-spain@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "All Saints Day, or Todos Los Santos, is observed on November 1 in Spain. This Christian solemnity honors all known and unknown saints, with families visiting cemeteries and sharing traditional foods."
+  },
+  "coronation-day-of-his-majesty-the-king@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Coronation Day of His Majesty the King, observed every November 1, commemorates the coronation of Bhutan's fifth 'Dragon King,' Jigme Khesar Namgyel Wangchuck. Discover Bhutan's unique celebration of its beloved monarch."
+  },
+  "all-saints-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "All Saints Day, observed on November 1, honors all Christian saints, both known and unknown. It's a day for reverence, remembrance, and giving thanks for spiritual guidance."
+  },
+  "anniversary-of-the-revolution@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "The Anniversary of the Revolution in Algeria on November 1 commemorates the start of its war of independence from France. Discover its history and significance."
+  },
+  "d-hamilton-jackson-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "D. Hamilton Jackson Day, observed on November 1, honors the legacy of a free press advocate in the U.S. Virgin Islands. Discover his fight for freedom of speech."
+  },
+  "haryana-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Haryana Day, celebrated on November 1, marks the formation of the Indian state of Haryana in 1966. Discover its rich cultural heritage and agricultural prowess."
+  },
+  "deck-the-everything-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Deck the Everything Day on November 1 encourages early holiday decorating, letting you embrace festive joy ahead of December. Discover tips and deals to transform your home."
+  },
+  "extra-mile-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Extra Mile Day on November 1 celebrates individuals and organizations who consistently exceed expectations. Discover how going the extra mile impacts communities and inspires personal growth. Learn to make a difference."
+  },
+  "antigua-independence-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Antigua Independence Day, celebrated on November 1, marks the nation's freedom from Britain in 1981. Discover how this Caribbean gem honors its heritage with vibrant festivities."
+  },
+  "calan-gaeaf@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Calan Gaeaf, celebrated on November 1, marks the Welsh welcome to winter and the spooky season. Discover its ancient Celtic roots and modern traditions."
+  },
+  "kut@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Kut, also known as Chavang Kut or Paddy Kut, is an ancient Indian harvest festival celebrated by the Kuki-Chin-Mizo people every November 1. Discover its rich history and cultural significance."
+  },
+  "karnataka-rajyotsava-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Karnataka Rajyotsava Day, celebrated every November 1, commemorates the state's formation in 1956. Discover vibrant cultural festivities, traditional music, and dance, marking a day of unity and pride for Kannadigas."
+  },
+  "national-authors-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Author's Day, observed every November 1, celebrates the brilliant minds behind our favorite books. Discover ways to honor writers and their literary contributions."
+  },
+  "international-pet-groomer-appreciation-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "International Pet Groomer Appreciation Day on November 1 honors the skilled professionals who keep our pets healthy and looking their best. Discover ways to thank your groomer."
+  },
+  "national-brush-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Brush Day, observed every November 1, reminds children and parents about the crucial importance of oral hygiene. Discover fun ways to brush and keep teeth healthy."
+  },
+  "national-calzone-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Calzone Day, celebrated every November 1, honors the beloved folded pizza filled with delicious ingredients. Discover its history, find deals, and learn how to make your own perfect calzone."
+  },
+  "kannada-rajyothsava@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Kannada Rajyothsava, or Karnataka Formation Day, celebrates the unification of Kannada-speaking regions into Karnataka state on November 1. Explore the rich culture and traditions of this Indian holiday."
+  },
+  "national-cinnamon-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Cinnamon Day on November 1 celebrates one of the world's oldest and most beloved spices. Discover its rich history, health benefits, and delicious uses in baking and cooking."
+  },
+  "national-biologic-coordinators-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Biologic Coordinators Day on November 1 honors the vital healthcare professionals who guide patients through complex biologic treatments. Discover their impact."
+  },
+  "national-cook-for-your-pets-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Cook For Your Pets Day on November 1 encourages pet owners to whip up homemade, vet-approved meals for their furry friends. Discover healthy recipes and celebrate your beloved companions."
+  },
+  "national-deep-fried-clams-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Deep Fried Clams Day, on November 1, celebrates the crispy, golden seafood that's a New England staple. Discover its history, find deals, and learn how to fry up your own batch for a delicious culinary experience."
+  },
+  "national-family-literacy-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Family Literacy Day on November 1 encourages families to read together, fostering strong bonds and vital literacy skills. Discover programs, resources, and ways to celebrate."
+  },
+  "national-pate-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Pâté Day on November 1 celebrates the rich, savory delicacy of pâté. Discover its diverse forms, from creamy liver to rustic country styles. Explore delicious ways to enjoy this classic spread."
+  },
+  "national-vinegar-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Vinegar Day on November 1 celebrates the versatile kitchen staple, from culinary uses to cleaning hacks. Discover its history, types, and surprising benefits."
+  },
+  "prime-meridian-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Prime Meridian Day, observed annually on November 1, celebrates the invisible line of 0° longitude in Greenwich, England, that defines global time zones and navigation. Discover its historical significance and modern-day impact."
+  },
+  "national-mia-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "National Mia Day celebrates everyone named Mia on November 1. Discover the name's meaning, its popularity, and creative ways to honor the Mias in your life. Join the appreciation!"
+  },
+  "world-vegan-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "World Vegan Day, celebrated every November 1, promotes a plant-based lifestyle for animal welfare, health, and environmental benefits. Discover its history and how to participate."
+  },
+  "national-fig-week@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "kind": "range",
+   "summary": "National Fig Week runs from November 1 to 7, celebrating the versatile and nutritious fig. Discover delicious recipes, health benefits, and creative ways to enjoy this ancient fruit all week long. Join the festivities!"
+  },
+  "national-medical-cannabis-week@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "kind": "range",
+   "summary": "National Medical Cannabis Week, November 1-7, raises vital awareness for therapeutic cannabis access. Explore its benefits, destigmatize use, and support patient rights."
+  },
+  "puducherry-liberation-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Puducherry Liberation Day on November 1 commemorates the 1954 transfer of French India to the Republic of India. Discover its history and how the union territory celebrates."
+  },
+  "world-communication-week@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-07",
+   "kind": "range",
+   "summary": "World Communication Week, observed annually from November 1–7, highlights the power of effective communication in all its forms. Explore its history, impact, and ways to improve your connections through various channels."
+  },
+  "scented-candle-day@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "kind": "day",
+   "summary": "Scented Candle Day on November 1 invites you to relax with delightful aromas. Discover the calming power of fragrance, explore new scents, and unwind. Find deals on your favorite candles."
+  },
+  "adopt-a-senior-pet-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Adopt A Senior Pet Month, observed every November, highlights the plight of older animals in shelters. Discover why senior pets make wonderful companions and how to support their adoption."
+  },
+  "adopt-a-turkey-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Adopt a Turkey Month takes place every November, offering a compassionate way to save turkeys from the dinner table. Learn how to support sanctuaries and advocate for animal welfare."
+  },
+  "aviation-history-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Aviation History Month in November celebrates America's pivotal role in flight. Explore milestones, honor pioneers, and discover the impact of aviation on our world. Learn more!"
+  },
+  "bladder-health-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Bladder Health Month is observed every November to raise awareness about bladder conditions, promote prevention, and encourage open discussion. Discover resources, support networks, and ways to advocate for better bladder health."
+  },
+  "diabetic-eye-disease-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Diabetic Eye Disease Month in November raises awareness about vision loss from diabetes. Learn about diabetic retinopathy, preventative care, and how to protect your eyesight."
+  },
+  "copd-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "COPD Awareness Month in November focuses on Chronic Obstructive Pulmonary Disease, affecting over 30 million Americans. Explore risk factors, symptoms, and ways to support lung health initiatives. Get involved."
+  },
+  "epilepsy-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Epilepsy Awareness Month, observed throughout November, educates the public on epilepsy's causes, symptoms, and treatments. Learn how to support research and reduce stigma."
+  },
+  "banana-pudding-lovers-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Banana Pudding Lovers Month celebrates the beloved dessert throughout November. Discover its rich history, find delicious recipes, and explore ways to enjoy this classic treat all month long. Join the festivities!"
+  },
+  "filipino-values-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Filipino Values Month, observed every November, highlights the rich cultural principles and traditions that define the Filipino identity. Explore its history and how to participate."
+  },
+  "gluten-free-diet-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Gluten-Free Diet Awareness Month in November highlights celiac disease, gluten sensitivity, and the benefits of a gluten-free lifestyle. Discover resources, support, and delicious alternatives."
+  },
+  "long-term-care-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Long-term Care Awareness Month in November highlights the critical need for quality long-term care for seniors and those with chronic conditions. Learn how to plan and advocate for compassionate support."
+  },
+  "erectile-dysfunction-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Erectile Dysfunction Awareness Month takes place every November, encouraging open conversations about ED, its causes, treatments, and impact on men's health. Learn more."
+  },
+  "lung-cancer-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Lung Cancer Awareness Month is observed every November to highlight the need for research and cultivate understanding of the disease. Learn how to get involved."
+  },
+  "manatee-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Manatee Awareness Month in November highlights the urgent need for conservation efforts to protect these vulnerable marine mammals. Learn about threats and how to help."
+  },
+  "military-family-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Military Family Month, observed every November, honors the profound sacrifices and unwavering support of military families. Discover ways to show appreciation for their dedication."
+  },
+  "family-stories-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Family Stories Month celebrates personal heritage every November. Discover ways to preserve your family's unique history through interviews, photos, and heirlooms."
+  },
+  "library-and-information-services-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Library and Information Services Month, celebrated throughout November, highlights the crucial role of libraries and information professionals. Discover how to support these vital community hubs and their impact on knowledge access."
+  },
+  "national-adoption-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Adoption Month in November raises awareness for children awaiting families and celebrates all forms of adoption. Learn how to support or get involved."
+  },
+  "national-alzheimers-disease-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Alzheimer's Disease Awareness Month, observed each November, highlights the fight against this cruel disease affecting over 6 million Americans. Learn about symptoms, support, and research to help those impacted."
+  },
+  "national-consciousness-month-for-punctuality-and-civility@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Consciousness Month for Punctuality and Civility is observed throughout November in the Philippines, promoting the value of time and courteous conduct. Learn how to foster better habits."
+  },
+  "national-diabetes-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Diabetes Month, observed every November, raises critical awareness about diabetes prevention, early detection, and management. Learn symptoms, risks, and how to live healthier."
+  },
+  "national-entrepreneurship-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Entrepreneurship Month is observed every November, celebrating the innovative spirit of business founders. Discover resources, support, and success stories."
+  },
+  "national-family-caregivers-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Family Caregivers Month in November honors the millions who provide essential care for loved ones. Discover resources, support networks, and ways to recognize these vital individuals."
+  },
+  "national-family-literacy-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Family Literacy Month in November encourages families to read together, fostering critical skills and strengthening bonds. Discover resources and activities to boost literacy in your home."
+  },
+  "national-fun-with-fondue-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Fun with Fondue Month celebrates the communal joy of melted cheese and chocolate throughout November. Discover recipes, deals, and ways to host your own fondue party."
+  },
+  "national-childrens-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Children's Month in the Philippines celebrates children throughout November, focusing on their rights to health, education, and protection. Discover ways to support Filipino youth."
+  },
+  "national-gratitude-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Gratitude Month, observed throughout November, encourages daily thankfulness for enhanced well-being. Discover ways to practice gratitude and its profound benefits for a happier, healthier life."
+  },
+  "national-healthy-skin-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Healthy Skin Month in November encourages proactive skincare and awareness of dermatological health. Learn to protect your skin, identify issues, and prevent disease."
+  },
+  "national-inspirational-role-models-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Inspirational Role Models Month, observed every November, celebrates individuals who positively influence and guide us. Discover how to honor and embody inspiring leadership."
+  },
+  "national-marrow-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Marrow Awareness Month in November highlights the critical need for bone marrow and stem cell donors, honoring donors and medical advancements. Learn how to get involved and save lives."
+  },
+  "national-muscle-health-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Muscle Health Month, observed each November, champions muscle as a vital organ for metabolism, immunity, and longevity. Discover how to prioritize strength for better health."
+  },
+  "american-heritage-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Native American Heritage Month, observed every November, honors the rich cultures, histories, and contributions of Indigenous peoples. Discover ways to celebrate."
+  },
+  "national-novel-writing-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Novel Writing Month (NaNoWriMo) challenges aspiring authors to write a 50,000-word novel during November. Join millions globally!"
+  },
+  "national-pepper-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Pepper Month celebrates the vibrant world of peppers throughout November. Explore diverse varieties, discover new recipes, and embrace their culinary versatility. Spice up your palate!"
+  },
+  "national-life-writing-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Life Writing Month, celebrated every November, encourages individuals to pen their personal stories and memoirs. Discover tips and resources to document your unique journey."
+  },
+  "national-pinhole-gum-rejuvenation-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Pinhole Gum Rejuvenation Month in November raises awareness for receding gums and the minimally invasive pinhole surgical technique. Learn about treatment options and gum health."
+  },
+  "national-pomegranate-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Pomegranate Month celebrates the vibrant, nutrient-rich fruit throughout November. Discover its health benefits, culinary uses, and how to enjoy this ancient superfood."
+  },
+  "national-home-care-and-hospice-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Home Care and Hospice Month in November honors the dedicated professionals providing compassionate care and support to patients in their homes. Discover ways to recognize their vital work and impact."
+  },
+  "national-raisin-bread-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Raisin Bread Month is celebrated throughout November, honoring the sweet, spiced treat. Discover its history, how to enjoy it, and where to find the best loaves."
+  },
+  "national-repair-done-right-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Repair Done Right Month, observed throughout November, celebrates skilled repair workers for mobile devices, electronics, and appliances. Discover how to find reliable services and protect your investments."
+  },
+  "national-rice-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Rice Awareness Month, observed every November in the Philippines, champions healthier, locally-produced rice. Discover its importance and how to support Filipino farmers."
+  },
+  "national-scholarship-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Scholarship Month, observed each November, encourages students to find and apply for scholarships to fund their education. Discover resources and tips to secure debt-free college funding."
+  },
+  "no-shave-november@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "No-Shave November is a month-long campaign throughout November dedicated to raising cancer awareness and funds. Participants forgo shaving to embrace hair many cancer patients lose, donating grooming expenses to support research and education."
+  },
+  "pet-cancer-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Pet Cancer Awareness Month is observed throughout November, raising vital awareness about prevention, early detection, and treatment for our beloved animals. Learn how to support pets and their families."
+  },
+  "national-prevent-a-litter-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Prevent a Litter Month, observed every November, highlights the importance of spaying and neutering pets. Learn how responsible pet ownership reduces overpopulation and ensures animal well-being."
+  },
+  "pet-diabetes-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Pet Diabetes Month is observed throughout November, raising awareness for this lifelong condition affecting dogs and cats. Learn symptoms, management, and how to support pet health."
+  },
+  "national-roasting-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "National Roasting Month in November celebrates the dry-heat cooking method perfect for meats and vegetables. Discover recipes, tips, and deals to warm your kitchen all month long."
+  },
+  "peanut-butter-lovers-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Peanut Butter Lovers Month in November celebrates the creamy, crunchy spread. Discover recipes, deals, and fun facts about this beloved pantry staple all month long."
+  },
+  "worldwide-bereaved-siblings-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Worldwide Bereaved Siblings Month is observed every November, dedicated to those who have lost a sibling. This month offers support and resources for navigating grief."
+  },
+  "traditional-and-alternative-health-care-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Traditional and Alternative Health Care Month is observed throughout November, recognizing the importance of diverse healing practices. Learn about its origins and impact."
+  },
+  "philippine-book-development-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Philippine Book Development Month celebrates Filipino literature and authors every November. Discover local talent, explore new genres, and support the vibrant publishing industry."
+  },
+  "national-book-award-week@2027-11-07": {
+   "start": "2027-11-07",
+   "end": "2027-11-13",
+   "kind": "range",
+   "summary": "National Book Award Week, November 7–13, celebrates American literature and its future. Explore the annual literary awards, honor authors, and delve into the world of books. Support literacy and discover new voices."
+  },
+  "pta-healthy-lifestyles-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "PTA Healthy Lifestyles Month takes place every November, encouraging families and schools to prioritize physical activity and balanced nutrition. Discover how to promote well-being."
+  },
+  "national-game-puzzle-week@2027-11-20": {
+   "start": "2027-11-20",
+   "end": "2027-11-26",
+   "kind": "range",
+   "summary": "National Game & Puzzle Week, from November 20-26, encourages families to connect over board games, jigsaw puzzles, and word challenges. Discover ways to celebrate."
+  },
+  "world-antibiotic-awareness-week@2027-11-18": {
+   "start": "2027-11-18",
+   "end": "2027-11-24",
+   "kind": "range",
+   "summary": "World Antibiotic Awareness Week runs every second Monday in November, highlighting the urgent threat of antibiotic resistance. Learn how to use antibiotics responsibly and support global health efforts."
+  },
+  "stomach-cancer-awareness-month@2027-11-01": {
+   "start": "2027-11-01",
+   "end": "2027-11-30",
+   "kind": "month",
+   "summary": "Stomach Cancer Awareness Month in November educates on early detection, symptoms, and prevention. Learn how to support research and advocacy efforts. Join the fight against gastric cancer."
+  },
+  "national-tree-week@2027-11-27": {
+   "summary": "National Tree Week, from November 27 to December 5, is the U.K.'s largest tree celebration, encouraging planting and appreciation for trees. Discover ways to support conservation efforts and combat biodiversity loss."
   }
  }
 }
